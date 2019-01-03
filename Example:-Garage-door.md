@@ -14,3 +14,6 @@ When I click the 'open' button on the browser, Javascript on the *browser* runs,
 
 When the server receives the command it broadcasts the message to everyone who is subscribed. When the garage door initially connects to the server, it sends the server a command, saying that it wants to subscribe to any messages matching `garage door 1:*`. That means, when my laptop sends the message, only the garage door will receive it.
 
+Finally, when the garage door receives the message `garage door 1:open`, it opens the door.
+
+For obvious security reasons, messages and commands from different users are completely isolated from each other. 

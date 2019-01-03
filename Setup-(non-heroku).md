@@ -1,11 +1,12 @@
 Requirements
  - Node.js version 8.9.4
  - Redis
+ - 
 
 Setup:
 1. Clone repo: `git clone https://github.com/sunny-lan/ksut-server.git`
 2. Go into repo: `cd ksut-server`
-3. Run `yarn install` to install dependencies. (You may use `npm install` or `pnpm install` as well).
+3. Run `npm install` to install dependencies. (You may use `yarn install` or `pnpm install` as well). `pnpm` is recommended as it is the fastest.
 4. Edit configuration files
 5. Run `node index` to start server
 

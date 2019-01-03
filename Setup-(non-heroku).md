@@ -1,5 +1,5 @@
 Requirements
- - Node.js version 8.9.4
+ - Node.js - Tested versions: 8.9.4 (recommended), 10.13.0
  - Redis
 
 Setup:

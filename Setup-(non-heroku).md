@@ -1,7 +1,6 @@
 Requirements
  - Node.js version 8.9.4
  - Redis
- - 
 
 Setup:
 1. Clone repo: `git clone https://github.com/sunny-lan/ksut-server.git`

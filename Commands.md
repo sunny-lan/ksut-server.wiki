@@ -1,6 +1,8 @@
 Commands are sent to the server in order to interact with it.
 
-To make things shorter, commands will be shown in the form **command name(parameter 1:type, parameter 2:type, ...)**
+To make things shorter, commands will be shown in the form 
+
+**command name(parameter 1:type, parameter 2:type, ...)**
 
 # Redis
 
